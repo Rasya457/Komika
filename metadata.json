@@ -1,0 +1,6 @@
+{
+  "name": "KomikNusa",
+  "description": "Aplikasi pembaca dan pencari manga lengkap berbahasa Indonesia dengan filter genre, status rilis, mode baca fleksibel, dan sinkronisasi pustaka cloud.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

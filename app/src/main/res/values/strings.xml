@@ -1,0 +1,129 @@
+<resources>
+    <string name="app_name">KomikNusa</string>
+
+    <!-- Navigasi Utama -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_search">Cari</string>
+    <string name="nav_library">Pustaka</string>
+
+    <!-- Autentikasi -->
+    <string name="auth_tagline">Dunia Manga Bahasa Indonesia</string>
+    <string name="auth_subtitle">Jelajahi ribuan manga terjemahan Indonesia dengan pencarian pintar, pembaca nyaman, dan sinkronisasi pustaka otomatis di cloud.</string>
+    <string name="auth_sign_in_google">Masuk dengan Google</string>
+    <string name="auth_signing_in">Menghubungkan akun...</string>
+    <string name="auth_feature_search">Filter Genre &amp; Status Cepat</string>
+    <string name="auth_feature_reader">Mode Webtoon &amp; Geser Halaman</string>
+    <string name="auth_feature_sync">Pustaka &amp; Riwayat Tersinkronisasi</string>
+    <string name="auth_sign_out">Keluar</string>
+
+    <!-- Beranda -->
+    <string name="home_featured_badge">PILIHAN POPULER</string>
+    <string name="home_read_now">Baca Sekarang</string>
+    <string name="home_continue_reading">Lanjutkan Membaca</string>
+    <string name="home_popular_title">Populer di Indonesia</string>
+    <string name="home_latest_title">Rilis Terbaru</string>
+    <string name="home_explore_genres">Jelajahi Genre</string>
+    <string name="home_see_all">Lihat Semua</string>
+
+    <!-- Pencarian & Filter -->
+    <string name="search_placeholder">Cari judul manga atau kata kunci...</string>
+    <string name="search_clear">Hapus pencarian</string>
+    <string name="search_filter_button">Filter</string>
+    <string name="search_filter_title">Filter &amp; Urutkan</string>
+    <string name="search_status_label">Status Rilis</string>
+    <string name="search_genre_label">Pilih Genre</string>
+    <string name="search_genre_hint">Cari genre...</string>
+    <string name="search_sort_label">Urutkan Berdasarkan</string>
+    <string name="search_genre_mode_label">Mode Pencocokan Genre</string>
+    <string name="search_genre_mode_and">Semua Genre (DAN)</string>
+    <string name="search_genre_mode_or">Salah Satu (ATAU)</string>
+    <string name="search_apply_filters">Terapkan Filter</string>
+    <string name="search_reset_filters">Reset Filter</string>
+    <string name="search_recent_title">Pencarian Terakhir</string>
+    <string name="search_results_count">Menampilkan %1$d dari %2$d manga</string>
+    <string name="search_empty_title">Manga Tidak Ditemukan</string>
+    <string name="search_empty_subtitle">Coba ubah kata kunci atau kurangi filter genre dan status yang aktif.</string>
+    <string name="search_load_more">Muat Lebih Banyak</string>
+    <string name="search_view_grid">Tampilan Grid</string>
+    <string name="search_view_list">Tampilan Daftar</string>
+
+    <!-- Status Manga -->
+    <string name="status_all">Semua</string>
+    <string name="status_ongoing">On-Going</string>
+    <string name="status_completed">Tamat</string>
+    <string name="status_hiatus">Hiatus</string>
+    <string name="status_cancelled">Dibatalkan</string>
+    <string name="status_unknown">Lainnya</string>
+
+    <!-- Urutan -->
+    <string name="sort_popular">Terpopuler</string>
+    <string name="sort_latest">Terbaru Diperbarui</string>
+    <string name="sort_rating">Rating Tertinggi</string>
+    <string name="sort_title_asc">Judul A–Z</string>
+
+    <!-- Detail Manga -->
+    <string name="detail_back">Kembali</string>
+    <string name="detail_add_library">Simpan ke Pustaka</string>
+    <string name="detail_in_library">Tersimpan</string>
+    <string name="detail_start_reading">Mulai Baca</string>
+    <string name="detail_continue_chapter">Lanjut Ch. %1$s</string>
+    <string name="detail_synopsis">Sinopsis</string>
+    <string name="detail_read_more">Selengkapnya</string>
+    <string name="detail_read_less">Ringkas</string>
+    <string name="detail_chapters_title">Daftar Chapter (%1$d)</string>
+    <string name="detail_no_chapters">Belum ada chapter terjemahan bahasa Indonesia yang tersedia untuk manga ini.</string>
+    <string name="detail_sort_newest">Terbaru</string>
+    <string name="detail_sort_oldest">Terlama</string>
+    <string name="detail_author_unknown">Penulis tidak diketahui</string>
+    <string name="detail_no_synopsis">Belum ada sinopsis untuk manga ini.</string>
+    <string name="detail_saved_toast">Ditambahkan ke Pustaka</string>
+    <string name="detail_removed_toast">Dihapus dari Pustaka</string>
+
+    <!-- Pembaca -->
+    <string name="reader_settings">Pengaturan Pembaca</string>
+    <string name="reader_mode_label">Mode Baca</string>
+    <string name="reader_mode_webtoon">Gulir Vertikal (Webtoon)</string>
+    <string name="reader_mode_rtl">Geser Kanan ke Kiri (Manga)</string>
+    <string name="reader_mode_ltr">Geser Kiri ke Kanan</string>
+    <string name="reader_quality_label">Kualitas Gambar</string>
+    <string name="reader_quality_saver">Hemat Data (Cepat)</string>
+    <string name="reader_quality_hd">Resolusi Asli (HD)</string>
+    <string name="reader_prev_chapter">Ch. Sebelumnya</string>
+    <string name="reader_next_chapter">Ch. Berikutnya</string>
+    <string name="reader_page_indicator">Halaman %1$d / %2$d</string>
+    <string name="reader_loading_pages">Memuat halaman manga...</string>
+    <string name="reader_empty_pages">Halaman chapter tidak tersedia dari server sumber.</string>
+    <string name="reader_page_failed">Gagal memuat halaman %1$d</string>
+    <string name="reader_page_retry">Muat Ulang</string>
+    <string name="reader_quick_vertical">Vertikal</string>
+    <string name="reader_quick_paged">Halaman</string>
+    <string name="reader_backdrop_label">Latar Pembaca</string>
+    <string name="reader_backdrop_black">Hitam Pekat</string>
+    <string name="reader_backdrop_charcoal">Arang Gelap</string>
+    <string name="reader_backdrop_sepia">Sepia Hangat</string>
+    <string name="reader_zoom_in">Perbesar halaman</string>
+    <string name="reader_zoom_out">Perkecil halaman</string>
+    <string name="reader_zoom_reset">Reset zoom ke 100%</string>
+
+    <!-- Pustaka & Riwayat -->
+    <string name="library_tab_favorites">Favorit</string>
+    <string name="library_tab_history">Riwayat Baca</string>
+    <string name="library_empty_favorites_title">Pustaka Masih Kosong</string>
+    <string name="library_empty_favorites_subtitle">Simpan manga favoritmu agar mudah dipantau dan tersinkronisasi di cloud.</string>
+    <string name="library_empty_history_title">Belum Ada Riwayat Baca</string>
+    <string name="library_empty_history_subtitle">Mulai baca chapter pertamamu untuk melacak progres secara otomatis.</string>
+    <string name="library_explore_cta">Jelajahi Manga</string>
+    <string name="library_theme_dark">Mode Gelap</string>
+    <string name="library_theme_light">Mode Terang</string>
+    <string name="library_remove_history">Hapus riwayat</string>
+    <string name="library_guest_title">Mode Tamu (Lokal)</string>
+    <string name="library_guest_subtitle">Tersimpan di perangkat • Masuk Google opsional untuk sinkron cloud</string>
+    <string name="library_optional_login">Masuk Google</string>
+
+    <!-- Umum / Error -->
+    <string name="action_retry">Coba Lagi</string>
+    <string name="error_network_generic">Gagal memuat data. Periksa koneksi internet Anda lalu coba lagi.</string>
+    <string name="content_desc_manga_cover">Sampul manga %1$s</string>
+    <string name="content_desc_reader_page">Halaman manga %1$d</string>
+    <string name="content_desc_toggle_theme">Ubah tema gelap atau terang</string>
+</resources>

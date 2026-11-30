@@ -1,0 +1,136 @@
+{
+  "entities": {
+    "LibraryEntry": {
+      "title": "LibraryEntry",
+      "description": "A manga title saved to a user's personal cloud library/favorites.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID."
+        },
+        "mangaId": {
+          "type": "string",
+          "description": "MangaDex UUID identifying the manga."
+        },
+        "title": {
+          "type": "string",
+          "description": "Display title of the manga."
+        },
+        "coverUrl": {
+          "type": "string",
+          "description": "Cover image URL for the manga."
+        },
+        "status": {
+          "type": "string",
+          "enum": ["ongoing", "completed", "hiatus", "cancelled", "unknown"],
+          "description": "Publication status of the manga."
+        },
+        "year": {
+          "type": "integer",
+          "description": "Optional release year of the manga."
+        },
+        "genres": {
+          "type": "array",
+          "description": "List of Indonesian genre labels (max 15)."
+        },
+        "addedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when added via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when last updated via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": ["userId", "mangaId", "title", "coverUrl", "status", "genres", "addedAt", "updatedAt"]
+    },
+    "ReadingHistory": {
+      "title": "ReadingHistory",
+      "description": "Tracks a user's reading progress and read chapters for a specific manga.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID."
+        },
+        "mangaId": {
+          "type": "string",
+          "description": "MangaDex UUID identifying the manga."
+        },
+        "title": {
+          "type": "string",
+          "description": "Display title of the manga."
+        },
+        "coverUrl": {
+          "type": "string",
+          "description": "Cover image URL for the manga."
+        },
+        "lastChapterId": {
+          "type": "string",
+          "description": "MangaDex UUID of the last read chapter."
+        },
+        "lastChapterNumber": {
+          "type": "string",
+          "description": "Chapter number label (e.g. '12' or '12.5')."
+        },
+        "lastChapterTitle": {
+          "type": "string",
+          "description": "Optional title of the last read chapter."
+        },
+        "lastPageIndex": {
+          "type": "integer",
+          "description": "Zero-based index of the last read page."
+        },
+        "totalPages": {
+          "type": "integer",
+          "description": "Total pages in the last read chapter."
+        },
+        "readChapterIds": {
+          "type": "array",
+          "description": "Bounded list of chapter UUIDs read by this user (max 500)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when first read via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when progress last updated via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": [
+        "userId",
+        "mangaId",
+        "title",
+        "coverUrl",
+        "lastChapterId",
+        "lastChapterNumber",
+        "lastChapterTitle",
+        "lastPageIndex",
+        "totalPages",
+        "readChapterIds",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/library/{mangaId}": {
+      "schema": {
+        "$ref": "#/entities/LibraryEntry"
+      },
+      "description": "User's favorited/bookmarked manga titles isolated per userId."
+    },
+    "/users/{userId}/history/{mangaId}": {
+      "schema": {
+        "$ref": "#/entities/ReadingHistory"
+      },
+      "description": "User's manga reading history and chapter progress isolated per userId."
+    }
+  }
+}
